@@ -17,5 +17,5 @@
 - SQL
 - Python
 ## Контакты
-- Телеграмм: @reasonshaking
+- Телеграм: @reasonshaking
 - Почта: qanikitamax@gmail.com
